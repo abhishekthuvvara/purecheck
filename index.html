@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"> <!-- Text encoding: supports normal English and symbols. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Makes the page fit phones and computers. -->
+  <meta name="description" content="PureCheck educational food-adulteration awareness project.">
+  <title>PureCheck | Know Your Food</title>
+  <link rel="stylesheet" href="css/style.css"> <!-- Loads all page styling from one CSS file. -->
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">🛡️ PureCheck</a>
+    <button class="menu-button" id="menuButton" aria-expanded="false">☰ Menu</button>
+    <nav class="navigation" id="navigation" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#foods">Foods</a><a href="#resources">Resources</a><a href="#team">Team</a><a href="#gallery">Gallery</a>
+      <button class="theme-button" id="themeButton" type="button">🌙 Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME SECTOR: Main introduction and search controls. -->
+    <section class="hero section" id="home">
+      <p class="eyebrow">FOOD SAFETY AWARENESS PROJECT</p>
+      <h1>Know your food, calmly.</h1>
+      <p class="intro">PureCheck shares simple educational information about common food adulterants in India. Home checks are indicative only and do not replace laboratory testing.</p>
+      <a class="primary-button" href="#foods">Explore foods</a>
+    </section>
+
+    <!-- FOOD SECTOR: Search, filter buttons, and food cards are created by script.js. -->
+    <section class="section" id="foods">
+      <div class="section-heading"><div><p class="eyebrow">LEARN & CHECK</p><h2>Explore common foods</h2></div>
+        <label class="search-label" for="foodSearch">Search foods or adulterants</label>
+      </div>
+      <input id="foodSearch" class="search-box" type="search" placeholder="Try milk, starch, turmeric...">
+      <div class="filter-row" id="filterButtons" aria-label="Food category filters">
+        <button class="filter-button active" data-filter="all" type="button">All foods</button>
+        <button class="filter-button" data-filter="dairy" type="button">Dairy</button>
+        <button class="filter-button" data-filter="grains" type="button">Grains</button>
+        <button class="filter-button" data-filter="spices" type="button">Spices</button>
+        <button class="filter-button" data-filter="other" type="button">Other</button>
+      </div>
+      <p class="result-count" id="resultCount" aria-live="polite"></p>
+      <div class="food-grid" id="foodGrid"></div>
+      <div class="detail-panel" id="foodDetails" hidden></div>
+    </section>
+
+    <!-- HOW IT WORKS SECTOR: Short project explanation for the review panel. -->
+    <section class="section info-section" id="how">
+      <p class="eyebrow">PROJECT WORKFLOW</p><h2>How PureCheck works</h2>
+      <div class="three-grid">
+        <article class="info-card"><span>01</span><h3>Choose a food</h3><p>Select a food item from the cards or use the search box.</p></article>
+        <article class="info-card"><span>02</span><h3>Read the information</h3><p>View possible adulterants, health concerns, and educational observations.</p></article>
+        <article class="info-card"><span>03</span><h3>Check official sources</h3><p>Use FSSAI resources and seek laboratory confirmation when needed.</p></article>
+      </div>
+    </section>
+
+    <!-- RESOURCES SECTOR: Official external references. -->
+    <section class="section" id="resources">
+      <p class="eyebrow">TRUSTED INFORMATION</p><h2>Official food-safety resources</h2>
+      <div class="resource-list">
+        <a href="https://www.fssai.gov.in" target="_blank" rel="noopener">FSSAI – Food Safety and Standards Authority of India ↗</a>
+        <a href="https://foscos.fssai.gov.in" target="_blank" rel="noopener">Food Safety Connect / FoSCoS ↗</a>
+        <a href="https://www.fssai.gov.in/upload/uploadfiles/files/DART_Book.pdf" target="_blank" rel="noopener">FSSAI DART booklet ↗</a>
+      </div>
+    </section>
+
+    <!-- TEAM SECTOR: Team details are easy to update in script.js. -->
+    <section class="section info-section" id="team">
+      <p class="eyebrow">OUR PEOPLE</p><h2>CSP project team</h2>
+      <div class="team-grid" id="teamGrid"></div>
+    </section>
+
+    <!-- GALLERY SECTOR: Uses the images copied from the original project. -->
+    <section class="section" id="gallery">
+      <p class="eyebrow">PROJECT MOMENTS</p><h2>Project gallery</h2>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+  </main>
+
+  <footer class="footer"><strong>PureCheck</strong><p>Educational awareness only. A home observation cannot confirm food purity.</p><a href="#home">Back to top ↑</a></footer>
+  <script src="js/script.js"></script> <!-- Loads the small JavaScript file for search, filters, menus, and theme. -->
+</body>
+</html>
